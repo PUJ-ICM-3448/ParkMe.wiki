@@ -1,6 +1,6 @@
 **# Presentación del Proyecto**
 
-**# Nombre del Equipo**
+**## Nombre del equipo**
 
 Equipo ParkMe Developers
 
