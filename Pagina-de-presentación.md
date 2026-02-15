@@ -1,4 +1,4 @@
-# **# Presentación del Proyecto**
+# ** Presentación del Proyecto**
 
 **# Nombre del Equipo**
 
