@@ -16,3 +16,9 @@ ParkMe – Aplicación móvil para encontrar y compartir parqueaderos
 
 Estudiante de 20 años de edad de Ingeniería de Sistemas en séptimo semestre de la Pontificia Universidad Javeriana con gustos en los deportes, cine, videojuegos y con interés en aprender todo lo que se pueda sobre la computación móvil
 
+
+### **Edwin Gerardo Quiñones Suarez**
+
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/0b7b8586-7e4e-4de3-8bcd-71e324a490b6" />
+
+Estudiante de 20 años de edad de Ingeniería de Sistemas en séptimo semestre de la Pontificia Universidad Javeriana, me gusta jugar futbol sala, ir al cine, runner y con interés en aprender todo lo que se pueda sobre la computación móvil.
